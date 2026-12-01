@@ -34,4 +34,4 @@ Para calcular los indicadores después de detener el streaming:
 
 ## Dashboard Looker Studio
 
-PEGAR_AQUI_EL_ENLACE_PUBLICO
+https://datastudio.google.com/reporting/46788ae3-a862-4d1f-8ba0-a6d4d9460fd6
